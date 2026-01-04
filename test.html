@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8" />
+<title>行銷學測驗系統（完整題庫 200 題）</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="quiz-box">
+
+  <div id="startScreen">
+    <h1>行銷學測驗系統</h1>
+    <p>題庫 200題｜隨機題序+隨機選項+計分+錯題回顯</p>
+    <button id="startBtn" onclick="startQuiz()">開始測驗</button>
+  </div>
+
+  <div id="quizScreen" style="display:none;">
+    <div id="timer"></div>
+    <div id="progress"></div>
+
+    <div class="question" id="questionText"></div>
+    <div class="choices" id="choices"></div>
+
+    <!-- ★★ 你之前缺少這顆 → 已補上且可使用 ★★ -->
+    <button id="confirmBtn" onclick="confirmAnswer()">確認答案</button>
+
+    <button id="nextBtn" onclick="nextQuestion()">下一題</button>
+  </div>
+
+  <div id="resultScreen">
+    <div id="finalScore"></div>
+    <div class="result-list" id="detail"></div>
+    <button id="restartBtn" onclick="location.reload()">重新測驗</button>
+  </div>
+
+</div>
+
+<script src="questions.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

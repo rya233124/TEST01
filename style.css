@@ -1,0 +1,72 @@
+body{
+  font-family:"Segoe UI","Microsoft JhengHei",sans-serif;
+  background:#0f172a;
+  color:#e2e8f0;
+  display:flex;
+  justify-content:center;
+  padding:40px 10px;
+}
+.quiz-box{
+  width:900px;
+  background:#1e293b;
+  border-radius:12px;
+  padding:35px;
+  box-shadow:0 0 25px rgba(0,0,0,0.5);
+}
+#startScreen{text-align:center;}
+#startBtn{
+  background:#3b82f6; color:white;
+  padding:14px 45px;border-radius:8px;border:none;
+  font-size:20px;cursor:pointer;margin-top:18px;
+}
+#startBtn:hover{background:#60a5fa;transform:scale(1.06);}
+
+#timer,#progress{
+  background:#0c4a6e;
+  padding:8px 14px;border-radius:6px;
+  margin-bottom:10px;display:inline-block;
+  font-size:18px;
+}
+
+.question{font-size:20px;font-weight:bold;margin:16px 0;line-height:1.6;}
+
+.choices label{
+  display:block;background:#334155;padding:12px;margin-bottom:10px;
+  border-radius:8px;border:2px solid transparent;cursor:pointer;
+}
+.choices label:hover{background:#475569;border-color:#60a5fa;}
+
+.correct{background:#16a34a70!important;border-color:#16a34a!important;}
+.wrong{background:#dc262670!important;border-color:#dc2626!important;}
+
+button{font-family:inherit;transition:.25s;cursor:pointer;margin-top:15px;}
+
+#confirmBtn{
+  background:#fbbf24;color:#000;border:none;
+  font-size:18px;padding:12px 30px;border-radius:6px;display:none;
+}
+#confirmBtn:hover{background:#fcd34d;transform:scale(1.05);}
+
+#nextBtn{
+  background:#2563eb;color:white;border:none;
+  font-size:18px;padding:12px 28px;border-radius:6px;display:none;
+}
+#nextBtn:hover{background:#3b82f6;transform:scale(1.06);}
+
+#restartBtn{
+  background:#22c55e;color:black;border:none;
+  font-size:18px;padding:12px 28px;border-radius:6px;
+}
+#restartBtn:hover{background:#4ade80;transform:scale(1.07);}
+
+#resultScreen{text-align:center;display:none;}
+#finalScore{font-size:30px;color:#38bdf8;font-weight:bold;}
+
+.result-list{
+  text-align:left;background:#0f172a;padding:18px;border-radius:8px;
+  margin-top:20px;border-left:6px solid #3b82f6;
+  max-height:430px;overflow-y:auto;
+}
+.result-list p{margin-bottom:14px;font-size:15px;}
+.correctText{color:#22c55e;}
+.wrongText{color:#f87171;}
